@@ -11,7 +11,7 @@
   if(reduce||!window.Matter)return;
   var box=document.getElementById('gravity'),stat=document.getElementById('skills-static'),legend=document.getElementById('legend');
   var groups=[].slice.call(stat.querySelectorAll('.skill'));
-  box.hidden=false;legend.hidden=false;stat.style.display='none';
+  box.hidden=false;legend.hidden=false;stat.style.display='none';setTimeout(function(){window.__i18nApply&&window.__i18nApply()},0);
   var items=[];
   groups.forEach(function(g,gi){
     var name=g.querySelector('h4').textContent;

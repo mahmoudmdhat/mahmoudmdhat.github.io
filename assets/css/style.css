@@ -30,7 +30,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .hero{padding:64px 0 40px;background:radial-gradient(900px 400px at 85% -10%,rgba(79,140,255,.18),transparent 60%)}
 .hero .wrap.top{display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center}
 .tag{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--accent2);margin-bottom:18px;background:var(--bg2)}
-.tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-right:8px;vertical-align:middle}
+.tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-inline-end:8px;vertical-align:middle}
 h1{font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:800;letter-spacing:-.5px}
 h1 .role{display:block;color:var(--accent2);font-size:.55em;margin-top:10px;font-weight:700}
 .hero p.lead{color:var(--muted);font-size:18px;margin:20px 0 28px;max-width:560px}
@@ -62,8 +62,8 @@ section{padding:52px 0}
 .app .cat{color:var(--accent2);font-size:14px}
 .app p{color:var(--muted);margin-bottom:14px}
 .app ul{list-style:none;margin-bottom:18px}
-.app li{padding-left:22px;position:relative;margin:6px 0;font-size:15px}
-.app li::before{content:"";position:absolute;left:4px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.app li{padding-inline-start:22px;position:relative;margin:6px 0;font-size:15px}
+.app li::before{content:"";position:absolute;inset-inline-start:4px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--accent)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 .chip{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--accent2)}
 .stores{display:flex;gap:10px;flex-wrap:wrap}
@@ -84,9 +84,9 @@ section{padding:52px 0}
 @media(max-width:860px){.grid3{grid-template-columns:1fr}}
 
 /* experience */
-.timeline{border-left:2px solid var(--line);margin-left:8px}
-.job{position:relative;padding:0 0 30px 28px}
-.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.timeline{border-inline-start:2px solid var(--line);margin-inline-start:8px}
+.job{position:relative;padding-block:0 30px;padding-inline:28px 0}
+.job::before{content:"";position:absolute;inset-inline-start:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
 .job h3{font-size:19px}
 .job .when{color:var(--accent2);font-size:14px;margin:2px 0 8px}
 .job p{color:var(--muted);max-width:760px}
@@ -109,7 +109,7 @@ section{padding:52px 0}
 .gravity .g:active{cursor:grabbing}
 .gravity .hint{position:absolute;top:14px;left:0;right:0;text-align:center;color:var(--muted);font-size:13px;pointer-events:none}
 .legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;color:var(--muted);font-size:13px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:middle}
 .c0{background:#2f6bff}.c1{background:#7c5cff}.c2{background:#0e9f6e}.c3{background:#e8590c}.c4{background:#0891b2}.c5{background:#c0267d}
 @media(max-width:600px){.gravity{height:520px}.gravity .g{font-size:12.5px;padding:7px 12px}}
 /* drop-in reveal */
@@ -120,3 +120,11 @@ section{padding:52px 0}
 
 footer{padding:32px 0;color:var(--muted);font-size:14px;text-align:center}
 .mini-icon{width:56px;height:56px;border-radius:14px;object-fit:cover;image-rendering:auto}
+
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.lang:hover{border-color:var(--accent2)}
+[dir=rtl] body{font-family:"Segoe UI","Noto Sans Arabic","Geeza Pro",Tahoma,-apple-system,Arial,sans-serif}
+[dir=rtl] h1{letter-spacing:0}
+@media(max-width:480px){.nav-actions .btn{padding:10px 12px;font-size:13px}}
+[dir=rtl] p,[dir=rtl] li,[dir=rtl] .cat,[dir=rtl] .role,[dir=rtl] .stat span{unicode-bidi:plaintext}
