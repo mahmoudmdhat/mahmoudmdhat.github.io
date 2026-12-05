@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Medhat — Flutter Developer</title>
+<meta name="description" content="Flutter Developer with 3+ years building and shipping 10+ iOS and Android apps in healthcare, food delivery, e-commerce and real estate. Open to relocation (KSA, UAE, Qatar) and remote.">
+<meta property="og:title" content="Mahmoud Medhat — Flutter Developer">
+<meta property="og:description" content="3+ years · 10+ published iOS & Android apps · Payments, real-time chat & calling, maps, Arabic RTL.">
+<meta property="og:image" content="assets/img/mahmoud.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1224">
+<link rel="icon" href="assets/img/mahmoud.webp">
+<style>
+:root{
+  --bg:#0a1224; --bg2:#0e1830; --card:#121e3a; --line:#1f2d50;
+  --text:#e6ecf7; --muted:#93a3c3; --accent:#4f8cff; --accent2:#7fb0ff;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(10,18,36,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.3px}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+@media(max-width:720px){.links{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:.15s}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:#3f7bf0}
+.btn:hover{border-color:var(--accent2)}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{padding:64px 0 40px;background:radial-gradient(900px 400px at 85% -10%,rgba(79,140,255,.18),transparent 60%)}
+.hero .wrap.top{display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center}
+.tag{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--accent2);margin-bottom:18px;background:var(--bg2)}
+.tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-right:8px;vertical-align:middle}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:800;letter-spacing:-.5px}
+h1 .role{display:block;color:var(--accent2);font-size:.55em;margin-top:10px;font-weight:700}
+.hero p.lead{color:var(--muted);font-size:18px;margin:20px 0 28px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.photo{position:relative;justify-self:center}
+.photo img{width:300px;height:300px;object-fit:cover;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.photo::after{content:"";position:absolute;inset:-10px;border-radius:34px;border:1px solid rgba(79,140,255,.35);z-index:-1}
+@media(max-width:860px){.hero .wrap.top{grid-template-columns:1fr}.photo{order:-1}.photo img{width:200px;height:200px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.stat b{display:block;font-size:28px;color:#fff}
+.stat span{color:var(--muted);font-size:14px}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+section{padding:52px 0}
+.sec-title{font-size:30px;font-weight:800;margin-bottom:8px}
+.sec-sub{color:var(--muted);margin-bottom:32px}
+
+/* featured apps */
+.app{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;margin-bottom:22px}
+.app:nth-child(even){grid-template-columns:1.15fr 1fr}
+.app:nth-child(even) .shots{order:-1}
+.app-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.app-head img{width:56px;height:56px;border-radius:14px;border:1px solid var(--line);object-fit:cover}
+.letter{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:24px;color:#fff}
+.app h3{font-size:22px}
+.app .cat{color:var(--accent2);font-size:14px}
+.app p{color:var(--muted);margin-bottom:14px}
+.app ul{list-style:none;margin-bottom:18px}
+.app li{padding-left:22px;position:relative;margin:6px 0;font-size:15px}
+.app li::before{content:"";position:absolute;left:4px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--accent2)}
+.stores{display:flex;gap:10px;flex-wrap:wrap}
+.store{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;background:#000;border:1px solid #2a3557;font-size:13.5px;font-weight:600}
+.store:hover{border-color:var(--accent2)}
+.store svg{width:18px;height:18px}
+.shots{display:flex;gap:12px;justify-content:center}
+.shots img{width:31%;max-width:170px;border-radius:16px;border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+.shots.single img{width:auto;max-width:none;height:300px;aspect-ratio:9/13;object-fit:cover;object-position:top}
+@media(max-width:860px){.app,.app:nth-child(even){grid-template-columns:1fr}.app:nth-child(even) .shots{order:0}}
+
+/* more apps */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
+.mini h4{font-size:18px;margin:12px 0 2px}
+.mini .cat{color:var(--accent2);font-size:13.5px}
+.mini p{color:var(--muted);font-size:14.5px;margin:10px 0 16px;flex:1}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+
+/* experience */
+.timeline{border-left:2px solid var(--line);margin-left:8px}
+.job{position:relative;padding:0 0 30px 28px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job h3{font-size:19px}
+.job .when{color:var(--accent2);font-size:14px;margin:2px 0 8px}
+.job p{color:var(--muted);max-width:760px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.skill h4{font-size:15px;color:var(--accent2);margin-bottom:10px}
+@media(max-width:720px){.skills{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#132453,#0e1830);border:1px solid var(--line);border-radius:24px;padding:44px;text-align:center}
+.contact h2{font-size:30px;margin-bottom:10px}
+.contact p{color:var(--muted);margin-bottom:26px}
+.contact .cta{justify-content:center}
+
+/* gravity skills */
+.gravity{position:relative;height:340px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:radial-gradient(700px 300px at 50% 0%,rgba(79,140,255,.12),transparent 70%),var(--bg2);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.gravity .g{position:absolute;left:0;top:0;white-space:nowrap;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600;color:#fff;cursor:grab;will-change:transform;box-shadow:0 8px 18px -10px rgba(0,0,0,.8)}
+.gravity .g:active{cursor:grabbing}
+.gravity .hint{position:absolute;top:14px;left:0;right:0;text-align:center;color:var(--muted);font-size:13px;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;color:var(--muted);font-size:13px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.c0{background:#2f6bff}.c1{background:#7c5cff}.c2{background:#0e9f6e}.c3{background:#e8590c}.c4{background:#0891b2}.c5{background:#c0267d}
+@media(max-width:600px){.gravity{height:520px}.gravity .g{font-size:12.5px;padding:7px 12px}}
+/* drop-in reveal */
+.drop{opacity:0;transform:translateY(-70px)}
+.drop.in{animation:fall .9s cubic-bezier(.3,0,.7,1) both}
+@keyframes fall{0%{opacity:0;transform:translateY(-70px)}55%{opacity:1;transform:translateY(0)}70%{transform:translateY(-14px)}82%{transform:translateY(0)}90%{transform:translateY(-4px)}100%{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.drop{opacity:1;transform:none}.drop.in{animation:none}}
+
+footer{padding:32px 0;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Mahmoud<span>.</span>dev</a>
+    <div class="links">
+      <a href="#apps">Apps</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn primary" href="Mahmoud_Medhat_CV.pdf" download>Download CV</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap top">
+    <div>
+      <span class="tag">Open to new roles · KSA · UAE · Qatar · Remote</span>
+      <h1>Mahmoud Medhat<span class="role">Flutter Developer · Mobile Engineer (iOS &amp; Android)</span></h1>
+      <p class="lead">I build and ship production Flutter apps from first screen to App Store release. 10+ apps live in healthcare, food delivery, e-commerce and real estate, with Gulf payment gateways, real-time chat and calling, maps, and full Arabic (RTL) support.</p>
+      <div class="cta">
+        <a class="btn primary" href="#apps">See my apps</a>
+        <a class="btn" href="Mahmoud_Medhat_CV.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/mahmoud-medhat-mahmoud" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/1Mahmoud12" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="photo"><img src="assets/img/mahmoud.webp" alt="Mahmoud Medhat" width="300" height="300"></div>
+  </div>
+  <div class="wrap" style="margin-top:36px">
+    <div class="stats">
+      <div class="stat drop"><b>3+ years</b><span>Professional Flutter</span></div>
+      <div class="stat drop"><b>10+ apps</b><span>On Google Play &amp; App Store</span></div>
+      <div class="stat drop"><b>10,000+</b><span>Downloads (Takkeh, launch year)</span></div>
+      <div class="stat drop"><b>−30%</b><span>Checkout time (Ala Qdk)</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="apps">
+  <div class="wrap">
+    <h2 class="sec-title">Featured apps</h2>
+    <p class="sec-sub">Live apps I built and shipped. Tap a store button to try them.</p>
+
+    <article class="app drop">
+      <div>
+        <div class="app-head">
+          <div class="letter" style="background:#e8a33d">A</div>
+          <div><h3>Ala Qdk</h3><div class="cat">Food delivery · Codgoo</div></div>
+        </div>
+        <p>Customer app and restaurant seller app, built end-to-end.</p>
+        <ul>
+          <li>Cut checkout time by 30% by reworking the checkout flow</li>
+          <li>Seller dashboard built to support 200+ vendors</li>
+          <li>Arabic-first UI with full RTL support</li>
+        </ul>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.codgoo.alaaqadik" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3l10.6 10.6L3.6 23.5c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11.7 11.7l2.9 2.9-12.2 6.9 9.3-9.8zm0-2l-9.3-9.8 12.2 6.9-2.9 2.9zm4.1-2.3l3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-3.2-3.2 3.2-2.3z"/></svg>Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/ala-qdk-%D8%B9%D9%84%D9%89-%D9%82%D8%AF%D9%83/id6743190244" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a>
+        </div>
+      </div>
+      <div class="shots single"><img src="assets/img/alaqdk-1.webp" alt="Ala Qdk app screenshot" loading="lazy"></div>
+    </article>
+
+    <article class="app drop">
+      <div>
+        <div class="app-head">
+          <img src="assets/img/udh-icon.png" alt="UDH icon">
+          <div><h3>UDH (MyClinic)</h3><div class="cat">Healthcare appointments · UD-Tech</div></div>
+        </div>
+        <p>Medical appointment booking, built end-to-end as the sole Flutter developer.</p>
+        <ul>
+          <li>Doctor selection by specialty and clinic branch</li>
+          <li>Appointment booking with time-slot picker</li>
+          <li>Published on Google Play and the App Store</li>
+        </ul>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.mah852.myclinic" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3l10.6 10.6L3.6 23.5c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11.7 11.7l2.9 2.9-12.2 6.9 9.3-9.8zm0-2l-9.3-9.8 12.2 6.9-2.9 2.9zm4.1-2.3l3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-3.2-3.2 3.2-2.3z"/></svg>Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/udh/id6747332204" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a>
+        </div>
+      </div>
+      <div class="shots">
+        <img src="assets/img/udh-1.webp" alt="UDH home screen" loading="lazy">
+        <img src="assets/img/udh-2.webp" alt="UDH doctor list" loading="lazy">
+        <img src="assets/img/udh-3.webp" alt="UDH appointment booking" loading="lazy">
+      </div>
+    </article>
+
+    <article class="app drop">
+      <div>
+        <div class="app-head">
+          <img src="assets/img/codency-icon.png" alt="Codency icon">
+          <div><h3>Codency</h3><div class="cat">Healthcare emergency alerts · UD-Tech</div></div>
+        </div>
+        <p>Emergency alert system that connects medical staff during urgent cases.</p>
+        <ul>
+          <li>Proximity-based alerts to colleagues within a 1 km radius</li>
+          <li>Urgent push notifications (APNs / FCM)</li>
+          <li>White-label build with Flutter Flavors (Codency &amp; Codency 2)</li>
+        </ul>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.udtech.codency" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3l10.6 10.6L3.6 23.5c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11.7 11.7l2.9 2.9-12.2 6.9 9.3-9.8zm0-2l-9.3-9.8 12.2 6.9-2.9 2.9zm4.1-2.3l3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-3.2-3.2 3.2-2.3z"/></svg>Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/codency-%D9%83%D9%88%D8%AF%D9%86%D8%B3%D9%8A/id6740293964" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a>
+        </div>
+      </div>
+      <div class="shots">
+        <img src="assets/img/codency-1.webp" alt="Codency home" loading="lazy">
+        <img src="assets/img/codency-2.webp" alt="Codency emergency selection" loading="lazy">
+        <img src="assets/img/codency-3.webp" alt="Codency alert" loading="lazy">
+      </div>
+    </article>
+
+    <article class="app drop">
+      <div>
+        <div class="app-head">
+          <img src="assets/img/asl-icon.png" alt="ASL icon">
+          <div><h3>ASL (أصل)</h3><div class="cat">Real estate marketplace · Freelance</div></div>
+        </div>
+        <p>Property marketplace, built end-to-end as the sole Flutter developer.</p>
+        <ul>
+          <li>Browse apartments, offices, land, farms and factories</li>
+          <li>Interactive map search and unified search across listing sources</li>
+          <li>Digital wallet and in-app payments</li>
+        </ul>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.asl.user" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3l10.6 10.6L3.6 23.5c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11.7 11.7l2.9 2.9-12.2 6.9 9.3-9.8zm0-2l-9.3-9.8 12.2 6.9-2.9 2.9zm4.1-2.3l3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-3.2-3.2 3.2-2.3z"/></svg>Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/asl-%D8%A3%D8%B5%D9%84/id6791681109" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a>
+        </div>
+      </div>
+      <div class="shots">
+        <img src="assets/img/asl-1.webp" alt="ASL intro" loading="lazy">
+        <img src="assets/img/asl-2.webp" alt="ASL listings" loading="lazy">
+        <img src="assets/img/asl-3.webp" alt="ASL map search" loading="lazy">
+      </div>
+    </article>
+
+    <article class="app drop">
+      <div>
+        <div class="app-head">
+          <div class="letter" style="background:#d6303f">D</div>
+          <div><h3>Dobzz</h3><div class="cat">Merchant management · Codgoo</div></div>
+        </div>
+        <p>Store management app for merchants.</p>
+        <ul>
+          <li>Order creation, staff assignment and status tracking</li>
+          <li>Product catalog, real-time customer chat and store analytics</li>
+          <li>AI-powered sales suggestions</li>
+        </ul>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.mah852.dobbz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3l10.6 10.6L3.6 23.5c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11.7 11.7l2.9 2.9-12.2 6.9 9.3-9.8zm0-2l-9.3-9.8 12.2 6.9-2.9 2.9zm4.1-2.3l3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-3.2-3.2 3.2-2.3z"/></svg>Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/dobzz-system-%D8%AF%D9%88%D8%A8%D8%B2/id6745785966" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a>
+        </div>
+      </div>
+      <div class="shots single"><img src="assets/img/dobzz-1.webp" alt="Dobzz app screenshot" loading="lazy"></div>
+    </article>
+
+    <h3 class="sec-title" style="font-size:22px;margin:32px 0 16px">More published apps</h3>
+    <div class="grid3">
+      <div class="mini drop">
+        <div class="letter" style="background:#22a06b">G</div>
+        <h4>Gazzer</h4><div class="cat">Food &amp; grocery delivery</div>
+        <p>Customer, driver and vendor apps with integrated in-app payments.</p>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.refilex.gazzer.user" target="_blank" rel="noopener">Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/gazzer-food-grocery-delivery/id6670802440" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+      <div class="mini drop">
+        <div class="letter" style="background:#f2711c">T</div>
+        <h4>Takkeh</h4><div class="cat">Order tracking &amp; delivery</div>
+        <p>Live map tracking; 10,000+ downloads in the launch year; geolocation tuned for 25% better delivery efficiency.</p>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.mah852.takha" target="_blank" rel="noopener">Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/takka/id6502396946" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+      <div class="mini drop">
+        <div class="letter" style="background:#2f8fd8">C</div>
+        <h4>Cleaning World</h4><div class="cat">On-demand cleaning</div>
+        <p>Real-time booking, push notifications and in-app chat (+40% engagement); Stripe and Paymob payments.</p>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.cleaningworld.user" target="_blank" rel="noopener">Google Play</a>
+          <a class="store" href="https://apps.apple.com/eg/app/id6739479678" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">Experience</h2>
+    <p class="sec-sub">Where I've built and shipped.</p>
+    <div class="timeline">
+      <div class="job drop">
+        <h3>Flutter Developer · UD-Tech</h3>
+        <div class="when">Nov 2024 – Present</div>
+        <p>Real-time chat with SignalR and voice/video calling with WebRTC. Amazon Payment Services (PayFort) checkout with verification of uncertain transactions. Google, Apple and Facebook sign-in with JWT, and deep links with the .NET backend team. Shipped UDH and Codency; building Alter (multi-vertical marketplace) and MLM (classifieds).</p>
+      </div>
+      <div class="job drop">
+        <h3>Flutter Developer · Codgoo</h3>
+        <div class="when">Dec 2023 – Dec 2024</div>
+        <p>Built Ala Qdk (food delivery customer and seller apps) and Dobzz (merchant management) end-to-end.</p>
+      </div>
+      <div class="job drop">
+        <h3>Flutter Developer · Freelance projects</h3>
+        <div class="when">Jul 2023 – Jul 2026</div>
+        <p>Delivered Gazzer, ASL, Takkeh and Cleaning World for clients, from first screen to store release.</p>
+      </div>
+      <div class="job drop" style="padding-bottom:0">
+        <h3>B.Sc. Computer Engineering · Asyut University</h3>
+        <div class="when">2019 – 2023</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="sec-title">Skills</h2>
+    <p class="sec-sub">What I use every day. Grab a skill and throw it.</p>
+    <div class="gravity" id="gravity" hidden><div class="hint">Drag &amp; throw ↓</div></div>
+    <div class="legend" id="legend" hidden></div>
+    <div class="skills" id="skills-static">
+      <div class="skill"><h4>Mobile &amp; architecture</h4><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">iOS</span><span class="chip">Android</span><span class="chip">Clean Architecture</span><span class="chip">MVVM</span><span class="chip">SOLID</span><span class="chip">Flutter Flavors</span></div></div>
+      <div class="skill"><h4>State management</h4><div class="chips"><span class="chip">BLoC</span><span class="chip">Cubit</span><span class="chip">Riverpod</span><span class="chip">Provider</span><span class="chip">GetX</span><span class="chip">MobX</span></div></div>
+      <div class="skill"><h4>Payments</h4><div class="chips"><span class="chip">Amazon Payment Services (PayFort)</span><span class="chip">PayTabs</span><span class="chip">Stripe</span><span class="chip">Paymob</span><span class="chip">PayPal</span><span class="chip">Digital wallets</span></div></div>
+      <div class="skill"><h4>Real-time &amp; maps</h4><div class="chips"><span class="chip">SignalR</span><span class="chip">WebRTC</span><span class="chip">FCM</span><span class="chip">APNs</span><span class="chip">Google Maps</span><span class="chip">Live tracking</span></div></div>
+      <div class="skill"><h4>APIs &amp; data</h4><div class="chips"><span class="chip">REST</span><span class="chip">JWT</span><span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">Hive</span><span class="chip">Sqflite</span><span class="chip">.NET backends</span></div></div>
+      <div class="skill"><h4>Quality &amp; delivery</h4><div class="chips"><span class="chip">Unit / widget / integration tests</span><span class="chip">Arabic RTL</span><span class="chip">CI/CD</span><span class="chip">Git</span><span class="chip">App Store &amp; Play publishing</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact drop">
+      <h2>Let's work together</h2>
+      <p>Open to Flutter roles in Egypt, Saudi Arabia, UAE and Qatar, or remote.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:mahmoudmdhat852@gmail.com">mahmoudmdhat852@gmail.com</a>
+        <a class="btn" href="tel:+201127260336">+20 112 726 0336</a>
+        <a class="btn" href="https://wa.me/201127260336" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="Mahmoud_Medhat_CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Mahmoud Medhat · Built with plain HTML &amp; CSS · Hosted on GitHub Pages</footer>
+<script src="assets/js/matter.min.js"></script>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // drop-in reveal
+  var drops=document.querySelectorAll('.drop');
+  if(!('IntersectionObserver' in window)||reduce){drops.forEach(function(d){d.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=[].indexOf.call(e.target.parentNode.children,e.target);e.target.style.animationDelay=Math.min(i,6)*70+'ms';e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+    drops.forEach(function(d){io.observe(d)});
+  }
+  // gravity skills
+  if(reduce||!window.Matter)return;
+  var box=document.getElementById('gravity'),stat=document.getElementById('skills-static'),legend=document.getElementById('legend');
+  var groups=[].slice.call(stat.querySelectorAll('.skill'));
+  box.hidden=false;legend.hidden=false;stat.style.display='none';
+  var items=[];
+  groups.forEach(function(g,gi){
+    var name=g.querySelector('h4').textContent;
+    legend.insertAdjacentHTML('beforeend','<span><i class="c'+gi+'"></i>'+name.replace(/&/g,'&amp;')+'</span>');
+    g.querySelectorAll('.chip').forEach(function(c){
+      var el=document.createElement('div');el.className='g c'+gi;el.textContent=c.textContent;box.appendChild(el);items.push(el);
+    });
+  });
+  var M=Matter,engine=M.Engine.create({positionIterations:10,velocityIterations:8}),world=engine.world;engine.gravity.y=1;
+  var W,H,walls=[],bodies=[],started=false;
+  function build(){
+    W=box.clientWidth;H=box.clientHeight;
+    walls.forEach(function(w){M.Composite.remove(world,w)});
+    var t=400;
+    walls=[M.Bodies.rectangle(W/2,H+t/2,W*2,t,{isStatic:true}),M.Bodies.rectangle(-t/2,(H-4000)/2,t,H+4400,{isStatic:true}),M.Bodies.rectangle(W+t/2,(H-4000)/2,t,H+4400,{isStatic:true}),M.Bodies.rectangle(W/2,-4000,W*2,t,{isStatic:true})];
+    M.Composite.add(world,walls);
+  }
+  function start(){
+    if(started)return;started=true;build();
+    items.forEach(function(el,i){
+      var w=el.offsetWidth,h=el.offsetHeight;
+      var b=M.Bodies.rectangle(w/2+10+Math.random()*Math.max(1,W-w-20),-60-i*30,w,h,{chamfer:{radius:h/2},restitution:.35,friction:.4,density:.002,angle:(Math.random()-.5)*.6});
+      b.el=el;b.w=w;b.h=h;bodies.push(b);
+    });
+    M.Composite.add(world,bodies);
+    var mouse=M.Mouse.create(box);
+    mouse.element.removeEventListener('wheel',mouse.mousewheel);mouse.element.removeEventListener('mousewheel',mouse.mousewheel);mouse.element.removeEventListener('DOMMouseScroll',mouse.mousewheel);
+    var mc=M.MouseConstraint.create(engine,{mouse:mouse,constraint:{stiffness:.2,render:{visible:false}}});
+    M.Composite.add(world,mc);
+    var last=performance.now();
+    (function loop(now){
+      var dt=Math.min(now-last,32);last=now;M.Engine.update(engine,dt);
+      for(var i=0;i<bodies.length;i++){var b=bodies[i];b.el.style.transform='translate('+(b.position.x-b.w/2)+'px,'+(b.position.y-b.h/2)+'px) rotate('+b.angle+'rad)';}
+      requestAnimationFrame(loop);
+    })(last);
+  }
+  items.forEach(function(el){el.style.transform='translate(-999px,-999px)'});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){start();o.disconnect();}},{threshold:.3}).observe(box);}else start();
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(started)build();},200)});
+})();
+</script>
+</body>
+</html>
