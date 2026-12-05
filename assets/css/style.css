@@ -45,7 +45,7 @@ h1 .role{display:block;color:var(--accent2);font-size:.55em;margin-top:10px;font
 .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
 .stat b{display:block;font-size:28px;color:#fff}
 .stat span{color:var(--muted);font-size:14px}
-@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
 
 section{padding:52px 0}
 .sec-title{font-size:30px;font-weight:800;margin-bottom:8px}
