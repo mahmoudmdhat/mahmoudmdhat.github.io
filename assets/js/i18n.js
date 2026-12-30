@@ -21,7 +21,7 @@ var AR={
 "About me":"عني",
 "I've been building with Flutter since January 2023. In most of my projects I sat in the client meetings to gather requirements, then built the app and took it to the stores. Every app I've shipped works in Arabic (RTL) and English.":"أعمل بـ Flutter منذ يناير 2023. في أغلب مشاريعي حضرت اجتماعات العملاء لجمع المتطلبات، ثم بنيت التطبيق ونشرته على المتاجر. كل تطبيق نشرته يعمل بالعربية (RTL) والإنجليزية.",
 "Based in":"المكان",
-"Egypt · open to KSA, UAE, Qatar, remote":"مصر · متاح للسعودية والإمارات وقطر والعمل عن بُعد",
+"Egypt":"مصر",
 "Working at":"أعمل حاليًا في",
 "UD-Tech (part-time)":"UD-Tech (دوام جزئي)",
 "Studied":"الدراسة",
