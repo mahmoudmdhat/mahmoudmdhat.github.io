@@ -152,3 +152,54 @@ html[dir=rtl] .tags li,html[dir=rtl] .role,html[dir=rtl] .where{unicode-bidi:pla
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+/* ---------- app wall (desktop) ---------- */
+.wall{position:relative;height:clamp(520px,44vw,640px);margin:0 0 40px;border-radius:18px;overflow:hidden;
+  background:radial-gradient(120% 70% at 50% 0%,#2A2119 0%,#1A1510 55%,#130F0B 100%);isolation:isolate}
+.wall[hidden]{display:none}
+.w-cam{position:absolute;inset:0;transform-origin:0 0}
+.w-cam::after{content:"";position:absolute;left:0;right:0;top:78%;bottom:0;background:linear-gradient(180deg,rgba(14,11,8,0),rgba(14,11,8,.85));pointer-events:none}
+.w-row{position:absolute;inset:0 4% 9%;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1.6%;align-content:center}
+.w-niche{position:relative;width:100%;aspect-ratio:.54;padding:0;border:0;cursor:pointer;border-radius:999px 999px 10px 10px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 70%,#000) 0%,#120E0A 100%);
+  box-shadow:inset 0 10px 30px rgba(0,0,0,.65),inset 0 -2px 0 rgba(240,164,58,.25),0 18px 30px -18px rgba(0,0,0,.8);
+  display:flex;align-items:flex-end;justify-content:center;overflow:visible}
+.w-niche img{position:relative;width:80%;height:auto;margin-bottom:9%;border-radius:10px;box-shadow:0 14px 24px -10px rgba(0,0,0,.7);transition:transform .35s ease}
+.w-niche::after{content:"";position:absolute;left:-6%;right:-6%;bottom:-6px;height:6px;border-radius:3px;background:#2C241C}
+.w-glow{position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .25s;pointer-events:none;mix-blend-mode:screen;
+  box-shadow:inset 0 0 28px 3px rgba(240,164,58,.55);background:radial-gradient(60% 40% at 50% 18%,rgba(255,200,140,.28),rgba(255,200,140,0) 70%)}
+.w-niche:hover .w-glow,.w-niche:focus-visible .w-glow,.w-niche.lit .w-glow{opacity:1}
+.w-niche:hover img{transform:translateY(-6px)}
+.w-label{position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap;opacity:0;transition:opacity .25s;pointer-events:none}
+.w-label b{display:block;font-size:15px;font-weight:600;color:var(--text)}
+.w-label small{display:block;margin-top:4px;font:11px/1 var(--mono);letter-spacing:.08em;color:var(--accent)}
+html[lang=ar] .w-label small{font-family:var(--ar)}
+.w-niche:hover .w-label,.w-niche:focus-visible .w-label{opacity:1}
+.wall.zoomed .w-label{opacity:0!important}
+.w-copy{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);pointer-events:none}
+html[lang=ar] .w-copy{letter-spacing:0}
+.w-shade{position:absolute;inset:0;opacity:0;pointer-events:none;background:linear-gradient(90deg,rgba(12,9,7,.97) 0%,rgba(12,9,7,.9) 30%,rgba(12,9,7,.25) 50%,rgba(12,9,7,0) 60%)}
+html[dir=rtl] .w-shade{background:linear-gradient(270deg,rgba(12,9,7,.97) 0%,rgba(12,9,7,.9) 30%,rgba(12,9,7,.25) 50%,rgba(12,9,7,0) 60%)}
+.w-panel{position:absolute;inset-inline-start:5%;top:50%;transform:translateY(-50%);width:min(40%,440px);visibility:hidden;display:flex;flex-direction:column;gap:14px}
+.w-panel.on{visibility:visible}
+.w-g{opacity:0}
+.w-role{font-size:12px;letter-spacing:.12em;color:var(--accent)}
+.w-name{font-size:clamp(32px,3.4vw,46px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+html[lang=ar] .w-name{letter-spacing:0}
+.w-desc{margin-top:12px;color:var(--soft);font-size:16px;line-height:1.6}
+.w-stores{margin-top:14px}
+.w-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line2)}
+.w-back,.w-nav button{display:inline-flex;align-items:center;gap:8px;min-height:44px;background:none;border:0;color:var(--text);font:600 14px var(--sans);cursor:pointer}
+html[lang=ar] .w-back{font-family:var(--ar)}
+.w-back:hover,.w-nav button:hover{color:var(--accent)}
+.w-nav{display:flex;align-items:center;gap:8px}
+.w-nav button{justify-content:center;width:44px;border:1px solid var(--line2);border-radius:50%}
+.w-back svg,.w-nav svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:1.5}
+html[dir=rtl] .w-back svg,html[dir=rtl] .w-nav svg{transform:scaleX(-1)}
+.w-count{direction:ltr;unicode-bidi:isolate;font-size:12px;color:var(--muted);min-width:56px;text-align:center}
+@media (min-width:900px){
+  html.wall-on #projects .proj{display:none}
+  html.wall-on #projects .more{grid-column:1/-1;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:28px;align-items:start}
+  html.wall-on #projects .more h3{align-self:center}
+  html.wall-on #projects .more-app{border-top:0;padding-top:0;border-inline-start:1px solid var(--line2);padding-inline-start:24px}
+}

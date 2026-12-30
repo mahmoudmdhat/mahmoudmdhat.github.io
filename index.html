@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
 <link rel="preload" as="image" href="assets/img/mahmoud.webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/css/style.css?v=20261230c">
+<link rel="stylesheet" href="assets/css/style.css?v=20261230d">
 </head>
 <body>
 
@@ -150,6 +150,24 @@
 <section id="projects" class="wrap sec">
   <h2 class="center">My projects</h2>
   <p class="sub center">Live apps I built. Tap a store link to try them.</p>
+  <div class="wall" id="wall" hidden role="region" aria-label="App wall">
+    <div class="w-cam"><div class="w-row"></div></div>
+    <div class="w-shade" aria-hidden="true"></div>
+    <p class="w-copy mono">Select an app to step closer</p>
+    <section class="w-panel" aria-live="polite">
+      <div class="w-g"><p class="w-role mono"></p></div>
+      <div class="w-g"><h3 class="w-name"></h3><p class="w-desc"></p></div>
+      <div class="w-g"><ul class="w-tags tags"></ul><p class="w-stores stores"></p></div>
+      <div class="w-g w-foot">
+        <button class="w-back" type="button"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M9 5H1M4.5 1.5 1 5l3.5 3.5"/></svg><span>Back to all apps</span></button>
+        <div class="w-nav">
+          <button class="w-prev" type="button" aria-label="Previous app"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M6.5 1.5 3 5l3.5 3.5"/></svg></button>
+          <span class="w-count mono"></span>
+          <button class="w-next" type="button" aria-label="Next app"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 1.5 7 5 3.5 8.5"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </div>
   <div class="grid g3">
 
     <article class="card proj" style="--tint:#1E3A40">
@@ -309,7 +327,8 @@
 
 <footer class="wrap foot mono">© 2026 Mahmoud Medhat · Built by hand with HTML and CSS · Hosted on GitHub Pages</footer>
 
-<script src="assets/js/i18n.js?v=20261230c" defer></script>
+<script src="assets/js/i18n.js?v=20261230d" defer></script>
+<script src="assets/js/wall.js?v=2" defer></script>
 <script data-goatcounter="https://mahmoudmdhat.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

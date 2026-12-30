@@ -1,5 +1,7 @@
 (function(){
 var AR={
+"Select an app to step closer":"اختر تطبيقًا لتقترب منه",
+"Back to all apps":"العودة لكل التطبيقات",
 "Skip to content":"انتقل إلى المحتوى",
 "MAHMOUD":"محمود",
 "MEDHAT":"مدحت",
@@ -113,6 +115,7 @@ var AR={
 "© 2026 Mahmoud Medhat · Built by hand with HTML and CSS · Hosted on GitHub Pages":"© 2026 محمود مدحت · صُمم يدويًا بـ HTML و CSS · مستضاف على GitHub Pages"
 };
 var orig=new WeakMap(),cur='en';
+window.__t=function(x){var k=String(x).trim();return cur==='ar'&&AR[k]?AR[k]:x};
 function nodes(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),out=[],n;while(n=w.nextNode()){var p=n.parentElement;if(!p||p.closest('script,style'))continue;if(n.nodeValue.trim())out.push(n)}return out}
 function apply(lang){
   cur=lang;
