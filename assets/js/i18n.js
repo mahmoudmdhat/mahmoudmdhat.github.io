@@ -1,25 +1,136 @@
 (function(){
-var AR={"Browse the apps": "تصفّح التطبيقات", "Click a box to pull it out, click the screen to open it. Drag, or use the arrows.": "اضغط على علبة عشان تطلّعها، واضغط على الشاشة عشان تفتحها. اسحب أو استخدم الأسهم.", "Close ✕": "إغلاق ✕", "VIEW": "عرض", "Built ASL, Takkeh and Cleaning World for clients, from first screen to store release, and fixed payments, performance and customer flows in Gazzer.": "بنيت أصل و تكة و Cleaning World للعملاء، من أول شاشة لحد النشر على المتاجر، وأصلحت الدفع والأداء وخطوات العميل في Gazzer.", "Fixed payment issues, app performance and confusing customer flows.": "أصلحت مشاكل الدفع وأداء التطبيق وخطوات العميل المربكة.", "Two ways to order: add pieces to the cart, set the location and pay, or speak to the AI and it builds the cart and goes straight to payment once the customer confirms": "طريقتان للطلب: إضافة القطع للسلة وتحديد الموقع ثم الدفع، أو التحدث مع الذكاء الاصطناعي فيجهّز السلة وينتقل للدفع مباشرة بعد تأكيد العميل", "Also on the App Store:": "متاح أيضًا على App Store:", "Vendor app": "تطبيق المغسلة", "Driver app": "تطبيق المندوب", "Nathefah (نظيفة)": "نظيفة (Nathefah)", "Laundry on-demand · Codgoo": "خدمات الغسيل عند الطلب · Codgoo", "Laundry pickup and delivery in Saudi Arabia, with three apps: customer, laundry vendor and driver.": "استلام وتوصيل الغسيل في السعودية، بثلاثة تطبيقات: العميل، والمغسلة، والمندوب.", "AI order chat: customers type or speak what they need and get a priced order to review and edit before checkout": "محادثة طلب بالذكاء الاصطناعي: العميل يكتب أو يقول اللي محتاجه ويستلم طلبًا مسعّرًا يراجعه ويعدّله قبل الدفع", "AI assistant in the vendor app that answers by text or voice and opens the right screen in one tap": "مساعد ذكي في تطبيق المغسلة يرد بالكتابة أو الصوت ويفتح الشاشة المطلوبة بضغطة واحدة", "Live driver tracking, plus PayFort, Moyasar and Samsung Pay checkout": "تتبع المندوب مباشرة، والدفع عبر PayFort و Moyasar و Samsung Pay", "Mahmoud": "محمود", "Medhat": "مدحت", "Apps": "التطبيقات", "Experience": "الخبرات", "Skills": "المهارات", "Contact": "تواصل", "Download CV": "تحميل السيرة الذاتية", "Open to new roles · KSA · UAE · Qatar · Remote": "متاح لفرص جديدة · السعودية · الإمارات · قطر · عن بُعد", "Mahmoud Medhat": "محمود مدحت", "Flutter Developer · Mobile Engineer (iOS & Android)": "مطوّر Flutter · مهندس تطبيقات iOS و Android", "I build and ship production Flutter apps from first screen to App Store release. 10+ apps live in healthcare, food delivery, e-commerce and real estate, with Gulf payment gateways, real-time chat and calling, maps, and full Arabic (RTL) support.": "أبني تطبيقات Flutter وأنشرها من أول شاشة لحد النشر على المتاجر. أكثر من 10 تطبيقات منشورة في الرعاية الصحية وتوصيل الطعام والتجارة الإلكترونية والعقارات، مع بوابات دفع خليجية، ومحادثات ومكالمات فورية، وخرائط، ودعم كامل للعربية (RTL).", "See my apps": "شاهد تطبيقاتي", "LinkedIn": "لينكدإن", "3+ years": "+3 سنوات", "Professional Flutter": "خبرة احترافية في Flutter", "10+ apps": "+10 تطبيقات", "On Google Play & App Store": "على Google Play و App Store", "10,000+": "+10,000", "Downloads (Takkeh, launch year)": "تحميل لتطبيق تكة في أول سنة", "6 domains": "6 مجالات", "Health, delivery, retail, real estate, education": "صحة، توصيل، تجارة، عقارات، تعليم", "Featured apps": "أبرز التطبيقات", "Live apps I built and shipped. Tap a store button to try them.": "تطبيقات منشورة بنيتها بنفسي. اضغط زر المتجر لتجربتها.", "Food ordering & delivery · Freelance": "طلب وتوصيل الطعام · عمل حر", "Order from nearby restaurants and track the delivery live on the map.": "اطلب من المطاعم القريبة وتابع التوصيل مباشرة على الخريطة.", "10,000+ downloads in the launch year": "أكثر من 10,000 تحميل في أول سنة", "Live map order tracking; geolocation tuned for 25% better delivery efficiency": "تتبع الطلب مباشرة على الخريطة، وتحسين تحديد الموقع رفع كفاءة التوصيل 25%", "Digital wallet and in-app payments": "محفظة رقمية ومدفوعات داخل التطبيق", "Healthcare appointments · UD-Tech": "حجز مواعيد طبية · UD-Tech", "Medical appointment booking, built end-to-end as the sole Flutter developer.": "تطبيق حجز مواعيد طبية، بنيته بالكامل كمطوّر Flutter الوحيد.", "Doctor selection by specialty and clinic branch": "اختيار الطبيب حسب التخصص وفرع العيادة", "Appointment booking with time-slot picker": "حجز الموعد مع اختيار الوقت المناسب", "Published on Google Play and the App Store": "منشور على Google Play و App Store", "Healthcare emergency alerts · UD-Tech": "تنبيهات الطوارئ الطبية · UD-Tech", "Emergency alert system that connects medical staff during urgent cases.": "نظام تنبيهات طوارئ يربط الطاقم الطبي في الحالات العاجلة.", "Proximity-based alerts to colleagues within a 1 km radius": "تنبيهات للزملاء في نطاق 1 كم", "Urgent push notifications (APNs / FCM)": "إشعارات عاجلة (APNs / FCM)", "White-label build with Flutter Flavors (Codency & Codency 2)": "نسختان من كود واحد باستخدام Flutter Flavors: ‏Codency و Codency 2", "Real estate marketplace · Freelance": "سوق عقارات · عمل حر", "Property marketplace, built end-to-end as the sole Flutter developer.": "منصة عقارات، بنيتها بالكامل كمطوّر Flutter الوحيد.", "Browse apartments, offices, land, farms and factories": "تصفح الشقق والمكاتب والأراضي والمزارع والمصانع", "Interactive map search and unified search across listing sources": "بحث تفاعلي على الخريطة وبحث موحّد في كل مصادر الإعلانات", "Kids' education platform for schools": "منصة تعليمية للأطفال للمدارس", "Arabic/English learning app for children, sold to schools, with a Parents Corner.": "تطبيق تعليمي للأطفال بالعربي والإنجليزي، يُباع للمدارس، مع ركن لأولياء الأمور.", "Lessons by grade and term, with reading progress and quizzes": "دروس حسب الصف والفصل الدراسي، مع متابعة التقدم واختبارات", "Points, levels and a leaderboard to keep kids motivated": "نقاط ومستويات ولوحة متصدرين لتحفيز الأطفال", "Merchant management · Codgoo": "إدارة المتاجر · Codgoo", "Store management app for merchants.": "تطبيق إدارة متاجر للتجار.", "Order creation, staff assignment and status tracking": "إنشاء الطلبات وتوزيعها على الموظفين وتتبع حالتها", "Product catalog, real-time customer chat and store analytics": "كتالوج المنتجات ومحادثة فورية مع العملاء وتحليلات المتجر", "AI-powered sales suggestions": "اقتراحات مبيعات بالذكاء الاصطناعي", "More published apps": "تطبيقات منشورة أخرى", "Food & grocery delivery": "توصيل طعام وبقالة", "Customer, driver and vendor apps with integrated in-app payments.": "تطبيقات للعميل والسائق والتاجر مع مدفوعات داخل التطبيق.", "On-demand cleaning": "خدمات تنظيف عند الطلب", "Real-time booking, push notifications and in-app chat (+40% engagement); Stripe and Paymob payments.": "حجز فوري وإشعارات ومحادثة داخل التطبيق رفعت التفاعل 40%، ومدفوعات Stripe و Paymob.", "Where I've built and shipped.": "الأماكن اللي بنيت ونشرت فيها.", "Flutter Developer · UD-Tech": "مطوّر Flutter · UD-Tech", "Nov 2024 – Present": "نوفمبر 2024 – حتى الآن", "Real-time chat with SignalR and voice/video calling with WebRTC. Amazon Payment Services (PayFort) checkout with verification of uncertain transactions. Google, Apple and Facebook sign-in with JWT, and deep links with the .NET backend team. Shipped UDH and Codency; building Alter (multi-vertical marketplace) and MLM (classifieds).": "محادثة فورية بـ SignalR ومكالمات صوت وفيديو بـ WebRTC. دفع عبر Amazon Payment Services ‏(PayFort) مع التحقق من المعاملات غير المؤكدة. تسجيل دخول بـ Google و Apple و Facebook عبر JWT، وروابط عميقة مع فريق ‎.NET. نشرت UDH و Codency، وأعمل على Alter وهو سوق متعدد الأقسام، و MLM للإعلانات المبوبة.", "Flutter Developer · Codgoo": "مطوّر Flutter · Codgoo", "Dec 2023 – Dec 2024": "ديسمبر 2023 – ديسمبر 2024", "Built Dobzz (merchant management with AI sales tools) end-to-end, plus customer and seller apps for food delivery.": "بنيت Dobzz بالكامل، وهو تطبيق لإدارة المتاجر بأدوات مبيعات بالذكاء الاصطناعي، بالإضافة لتطبيقات العميل والبائع لتوصيل الطعام.", "Flutter Developer · Freelance projects": "مطوّر Flutter · مشاريع حرة", "Jul 2023 – Jul 2026": "يوليو 2023 – يوليو 2026", "Delivered Gazzer, ASL, Takkeh and Cleaning World for clients, from first screen to store release.": "سلّمت Gazzer و أصل و تكة و Cleaning World للعملاء، من أول شاشة لحد النشر على المتاجر.", "B.Sc. Computer Engineering · Asyut University": "بكالوريوس هندسة الحاسبات · جامعة أسيوط", "What I use every day. Grab a skill and throw it.": "الأدوات اللي بستخدمها كل يوم. امسك أي مهارة وارميها.", "Drag & throw ↓": "اسحب وارمِ ↓", "Mobile & architecture": "الموبايل والمعمارية", "State management": "إدارة الحالة", "Payments": "المدفوعات", "Real-time & maps": "الوقت الفعلي والخرائط", "APIs & data": "الـ APIs والبيانات", "Quality & delivery": "الجودة والنشر", "Let's work together": "خلّينا نشتغل سوا", "Open to Flutter roles in Egypt, Saudi Arabia, UAE and Qatar, or remote.": "متاح لوظائف Flutter في مصر والسعودية والإمارات وقطر، أو عن بُعد.", "WhatsApp": "واتساب", "© 2026 Mahmoud Medhat · Built with plain HTML & CSS · Hosted on GitHub Pages": "© 2026 محمود مدحت · مبني بـ HTML و CSS · مستضاف على GitHub Pages", "Kids' education platform for schools · Codgoo": "منصة تعليمية للأطفال للمدارس · Codgoo", "Flutter Developer · UD-Tech (Part-time)": "مطوّر Flutter · UD-Tech (دوام جزئي)", "Flutter Developer · Codgoo (Full-time)": "مطوّر Flutter · Codgoo (دوام كامل)", "Jul 2026 – Present": "يوليو 2026 – حتى الآن", "Flutter Developer · YouVision Technologies": "مطوّر Flutter · YouVision Technologies", "Jan 2025 – Jul 2026": "يناير 2025 – يوليو 2026", "Built Warda, a multi-vendor flower marketplace with pickup and delivery, a custom bouquet builder and a merchant dashboard, and worked on Matlop.": "بنيت وردة، سوق زهور متعدد التجار مع الاستلام والتوصيل، وتصميم باقة مخصصة، ولوحة تحكم للتاجر، وعملت على تطبيق مطلوب.", "Warda (وردة)": "وردة (Warda)", "Flower marketplace · YouVision": "سوق زهور · YouVision", "Multi-vendor flowers with pickup and delivery, a custom bouquet builder and a merchant dashboard.": "زهور من عدة تجار مع الاستلام والتوصيل، وتصميم باقة مخصصة، ولوحة تحكم للتاجر.", "Content protection: screenshots and screen recording blocked": "حماية المحتوى: منع لقطات الشاشة وتسجيل الشاشة", "Building Falkool World, a kids' education platform for schools: lessons by grade, quizzes, points and leaderboard, a Parents Corner, and content protection that blocks screenshots and screen recording.": "أعمل على عالم فلكول، منصة تعليمية للأطفال للمدارس: دروس حسب الصف، واختبارات، ونقاط ولوحة متصدرين، وركن لأولياء الأمور، وحماية للمحتوى تمنع لقطات الشاشة وتسجيلها.", "Dec 2023 – Present": "ديسمبر 2023 – حتى الآن", "Building Falkool World (kids' education platform with content protection that blocks screenshots and screen recording), Warda (multi-vendor flower marketplace with a bouquet builder), and Dobzz (merchant management with AI sales tools), plus customer and seller apps for food delivery.": "أعمل على عالم فلكول (منصة تعليمية للأطفال مع حماية للمحتوى تمنع لقطات الشاشة وتسجيلها)، ووردة (سوق زهور متعدد التجار مع تصميم باقة مخصصة)، و Dobzz (إدارة متاجر بأدوات مبيعات بالذكاء الاصطناعي)، بالإضافة لتطبيقات العميل والبائع لتوصيل الطعام.", "Flower marketplace · Codgoo": "سوق زهور · Codgoo", "Esports & sports tournaments · UD-Tech": "بطولات الرياضات الإلكترونية والرياضية · UD-Tech", "Join gaming and sports tournaments, follow brackets and standings, and climb the leaderboard.": "انضم لبطولات الألعاب والرياضة، وتابع الجداول والترتيب، واطلع في لوحة المتصدرين.", "Tournament search and details with standings, brackets, matches and sponsors": "بحث عن البطولات وتفاصيلها مع الترتيب والجداول والمباريات والرعاة", "Tournament joining with custom registration questions and match result submission": "الانضمام للبطولات بأسئلة تسجيل مخصصة وإرسال نتائج المباريات", "Player profiles with levels, stats and leaderboards, shareable as PDF cards": "ملفات اللاعبين بالمستويات والإحصائيات ولوحات المتصدرين، وقابلة للمشاركة كبطاقات PDF", "Coming soon to Google Play & App Store": "قريبًا على Google Play و App Store"};
+var AR={
+"Skip to content":"انتقل إلى المحتوى",
+"MAHMOUD":"محمود",
+"MEDHAT":"مدحت",
+"About":"عني",
+"Experience":"الخبرات",
+"Services":"الخدمات",
+"Projects":"المشاريع",
+"Toolbox":"الأدوات",
+"Contact":"تواصل",
+"CV ↓":"السيرة الذاتية ↓",
+"Hello, I'm":"أهلًا، أنا",
+"Flutter engineer. I build full mobile products for iOS and Android.":"مهندس Flutter. أبني تطبيقات موبايل كاملة لـ iOS و Android.",
+"Hire me":"وظّفني",
+"My work":"أعمالي",
+"Download CV ↓":"تحميل السيرة الذاتية ↓",
+"10+ apps live":"+10 تطبيقات منشورة",
+"Arabic & English":"عربي وإنجليزي",
+"Latest: Nathefah, AI voice ordering":"الأحدث: نظيفة، الطلب بالصوت بالذكاء الاصطناعي",
+"About me":"عني",
+"I've been building with Flutter since January 2023. In most of my projects I sat in the client meetings to gather requirements, then built the app and took it to the stores. Every app I've shipped works in Arabic (RTL) and English.":"أعمل بـ Flutter منذ يناير 2023. في أغلب مشاريعي حضرت اجتماعات العملاء لجمع المتطلبات، ثم بنيت التطبيق ونشرته على المتاجر. كل تطبيق نشرته يعمل بالعربية (RTL) والإنجليزية.",
+"Based in":"المكان",
+"Egypt · open to KSA, UAE, Qatar, remote":"مصر · متاح للسعودية والإمارات وقطر والعمل عن بُعد",
+"Working at":"أعمل حاليًا في",
+"UD-Tech (part-time)":"UD-Tech (دوام جزئي)",
+"Studied":"الدراسة",
+"B.Sc. Computer Engineering, Asyut University":"بكالوريوس هندسة الحاسبات، جامعة أسيوط",
+"Languages":"اللغات",
+"Arabic (native) · English (very good)":"العربية (اللغة الأم) · الإنجليزية (جيد جدًا)",
+"Email":"البريد",
+"Phone":"الهاتف",
+"apps on the stores":"تطبيق على المتاجر",
+"years of Flutter":"سنوات مع Flutter",
+"downloads, Takkeh year one":"تحميل لتكة في سنتها الأولى",
+"Full-time, part-time and freelance work since 2023.":"دوام كامل وجزئي وعمل حر منذ 2023.",
+"Nov 2024 – Now":"نوفمبر 2024 – الآن",
+"Flutter Developer":"مطوّر Flutter",
+"UD-TECH · PART-TIME":"UD-TECH · دوام جزئي",
+"Codency and Codency 2 from one codebase with Flutter Flavors, SignalR chat, WebRTC calls, PayFort checkout, UDH and GXPER.":"Codency و Codency 2 من كود واحد باستخدام Flutter Flavors، ومحادثات SignalR، ومكالمات WebRTC، والدفع عبر PayFort، وتطبيقا UDH و GXPER.",
+"Dec 2023 – Dec 2026":"ديسمبر 2023 – ديسمبر 2026",
+"CODGOO · FULL-TIME":"CODGOO · دوام كامل",
+"Falkool World (kids education, screenshot protection), Nathefah (three apps with AI voice ordering), Dobzz and Warda.":"عالم فلكول (تعليم الأطفال، حماية من تصوير الشاشة)، ونظيفة (ثلاثة تطبيقات مع الطلب بالصوت بالذكاء الاصطناعي)، و Dobzz، ووردة.",
+"Jul 2023 – Jul 2026":"يوليو 2023 – يوليو 2026",
+"FREELANCE":"عمل حر",
+"Built ASL, Takkeh and Cleaning World for clients, from first screen to store release, and fixed payments, performance and customer flows in Gazzer.":"بنيت أصل وتكة و Cleaning World للعملاء من أول شاشة حتى النشر على المتاجر، وأصلحت الدفع والأداء وخطوات العميل في Gazzer.",
+"2019 – 2023":"2019 – 2023",
+"B.Sc. Computer Engineering":"بكالوريوس هندسة الحاسبات",
+"ASYUT UNIVERSITY":"جامعة أسيوط",
+"Started Flutter right after, in January 2023.":"بدأت Flutter بعدها مباشرة، في يناير 2023.",
+"What I can build for you":"ماذا أستطيع أن أبني لك",
+"A full mobile product":"تطبيق موبايل كامل",
+"One Flutter codebase for iOS and Android, from the first requirements meeting to the App Store and Google Play.":"كود Flutter واحد لـ iOS و Android، من أول اجتماع للمتطلبات حتى App Store و Google Play.",
+"Flutter engineering for your team":"هندسة Flutter لفريقك",
+"Clean Architecture, BLoC, tests and CI/CD, so the app stays easy to change after launch.":"Clean Architecture و BLoC واختبارات و CI/CD، ليبقى التطبيق سهل التطوير بعد الإطلاق.",
+"Payments, real-time and AI":"الدفع والوقت الفعلي والذكاء الاصطناعي",
+"PayFort, Moyasar and Stripe; live chat, calls and tracking; voice-to-order AI.":"PayFort و Moyasar و Stripe؛ محادثات ومكالمات وتتبع مباشر؛ وطلب بالصوت بالذكاء الاصطناعي.",
+"My projects":"مشاريعي",
+"Live apps I built. Tap a store link to try them.":"تطبيقات منشورة بنيتها. اضغط رابط المتجر لتجربتها.",
+"Nathefah (نظيفة)":"نظيفة (Nathefah)",
+"Laundry pickup in Saudi Arabia, three apps. Speak or type what you need: the AI builds the cart, then you confirm and pay.":"استلام الغسيل في السعودية، بثلاثة تطبيقات. قل أو اكتب ما تحتاجه: الذكاء الاصطناعي يجهّز السلة، ثم تؤكد وتدفع.",
+"AI ordering":"الطلب بالذكاء الاصطناعي",
+"Speech-to-text":"تحويل الصوت إلى نص",
+"Live tracking":"تتبع مباشر",
+"Vendor app":"تطبيق المغسلة",
+"Driver app":"تطبيق المندوب",
+"Falkool World (عالم فلكول)":"عالم فلكول (Falkool World)",
+"Lessons, points and leaderboards for school kids. App Review rejected it under guideline 3.1.1; we reworked sign-up, added screenshot protection, and it shipped.":"دروس ونقاط ولوحة متصدرين لطلاب المدارس. رفضته مراجعة Apple وفق البند 3.1.1، فأعدنا بناء التسجيل وأضفنا حماية من تصوير الشاشة، ثم نُشر.",
+"Screen protection":"حماية الشاشة",
+"Gamification":"تحفيز باللعب",
+"Arabic / RTL":"العربية / RTL",
+"Esports and sports tournaments: brackets, match results, leaderboards and player cards you can share as a PDF.":"بطولات رياضية وإلكترونية: جداول، ونتائج مباريات، ولوحات متصدرين، وبطاقات لاعبين تُشارك كملف PDF.",
+"Brackets & leaderboards":"الجداول ولوحات المتصدرين",
+"PDF generation":"إنشاء ملفات PDF",
+"Push notifications":"الإشعارات",
+"Coming soon to Google Play & App Store":"قريبًا على Google Play و App Store",
+"Takkeh (تكة)":"تكة (Takkeh)",
+"Food ordering where the customer follows the driver live on the map. 10,000+ downloads in its launch year.":"طلب طعام يتابع فيه العميل المندوب مباشرة على الخريطة. أكثر من 10,000 تحميل في سنة الإطلاق.",
+"Digital wallet":"محفظة رقمية",
+"Doctor booking by specialty and clinic branch, built end to end as the sole Flutter developer.":"حجز الأطباء حسب التخصص وفرع العيادة، بنيته بالكامل كمطوّر Flutter الوحيد.",
+"Appointments":"المواعيد",
+"Sole developer":"المطوّر الوحيد",
+"Emergency alerts that reach medical staff within 1 km. Two branded apps from one codebase.":"تنبيهات طوارئ تصل للطاقم الطبي في نطاق 1 كم. تطبيقان بهويتين من كود واحد.",
+"ASL (أصل)":"أصل (ASL)",
+"Real estate marketplace: apartments, offices, land, farms and factories in one search, with a digital wallet.":"سوق عقارات: شقق ومكاتب وأراضٍ ومزارع ومصانع في بحث واحد، مع محفظة رقمية.",
+"Search":"البحث",
+"Payments":"المدفوعات",
+"Store management for merchants: orders, staff, catalog, real-time chat and AI sales suggestions.":"إدارة المتاجر للتجار: الطلبات والموظفون والكتالوج ومحادثات فورية واقتراحات مبيعات بالذكاء الاصطناعي.",
+"Real-time chat":"محادثات فورية",
+"Analytics":"التحليلات",
+"Also shipped":"نشرت أيضًا",
+"Warda (وردة)":"وردة (Warda)",
+"· CODGOO":"· CODGOO",
+"Multi-vendor flower marketplace with a custom bouquet builder.":"سوق زهور متعدد البائعين مع تصميم باقات حسب الطلب.",
+"· FREELANCE":"· عمل حر",
+"Fixed payment issues, app performance and confusing customer flows.":"أصلحت مشاكل الدفع وأداء التطبيق وخطوات العميل المربكة.",
+"On-demand cleaning with booking, chat, and Stripe and Paymob payments.":"خدمات تنظيف عند الطلب مع الحجز والمحادثة والدفع عبر Stripe و Paymob.",
+"what I reach for first · everything here is in a shipped app":"ما أستخدمه أولًا · كل ما هنا موجود في تطبيق منشور",
+"01 / MOBILE & ARCHITECTURE":"01 / الموبايل والمعمارية",
+"02 / STATE MANAGEMENT":"02 / إدارة الحالة",
+"03 / PAYMENTS":"03 / المدفوعات",
+"04 / REAL-TIME & MAPS":"04 / الوقت الفعلي والخرائط",
+"05 / AI IN APPS":"05 / الذكاء الاصطناعي في التطبيقات",
+"06 / DATA & DELIVERY":"06 / البيانات والتسليم",
+"WebRTC calls":"مكالمات WebRTC",
+"AI order chat":"محادثة الطلب بالذكاء الاصطناعي",
+"In-app AI assistant":"مساعد ذكي داخل التطبيق",
+"Unit, widget & integration tests":"اختبارات Unit و Widget و Integration",
+"Arabic RTL in every app":"دعم العربية RTL في كل تطبيق",
+"Have an app in mind?":"عندك فكرة تطبيق؟",
+"Let's build it.":"خلّينا نبنيه.",
+"Email me":"راسلني",
+"© 2026 Mahmoud Medhat · Built by hand with HTML and CSS · Hosted on GitHub Pages":"© 2026 محمود مدحت · صُمم يدويًا بـ HTML و CSS · مستضاف على GitHub Pages"
+};
 var orig=new WeakMap(),cur='en';
-function nodes(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),out=[],n;while(n=w.nextNode()){var p=n.parentElement;if(!p||p.closest('script,.chips,#gravity .g,.sh-cap,.shd-body,.sh-cursor,.sh-stage'))continue;out.push(n)}return out}
+function nodes(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),out=[],n;while(n=w.nextNode()){var p=n.parentElement;if(!p||p.closest('script,style'))continue;if(n.nodeValue.trim())out.push(n)}return out}
 function apply(lang){
   cur=lang;
   nodes().forEach(function(n){
     if(!orig.has(n))orig.set(n,n.nodeValue);
     var o=orig.get(n),k=o.trim();
-    if(lang==='ar'&&AR[k])n.nodeValue=o.replace(k,AR[k]);else n.nodeValue=o;
+    n.nodeValue=(lang==='ar'&&AR[k])?o.replace(k,AR[k]):o;
   });
-  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  var h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';
   document.title=lang==='ar'?'محمود مدحت — مطوّر Flutter':'Mahmoud Medhat — Flutter Developer';
   var b=document.getElementById('lang');if(b){b.textContent=lang==='ar'?'EN':'ع';b.setAttribute('aria-label',lang==='ar'?'English':'عربي');}
   try{localStorage.setItem('lang',lang)}catch(e){}
 }
-window.__t=function(s){var k=String(s).trim();return cur==='ar'&&AR[k]?AR[k]:s};
-window.__i18nApply=function(){if(cur==='ar')apply('ar')};
 document.addEventListener('DOMContentLoaded',function(){
-  var q=new URLSearchParams(location.search).get('lang'),saved=null;
+  var q=null,saved=null;
+  try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
   try{saved=localStorage.getItem('lang')}catch(e){}
-  var start=q||saved||'en';if(start==='ar')apply('ar');
-  document.getElementById('lang').addEventListener('click',function(){apply(cur==='ar'?'en':'ar')});
+  if((q||saved)==='ar')apply('ar');
+  var b=document.getElementById('lang');if(b)b.addEventListener('click',function(){apply(cur==='ar'?'en':'ar')});
 });
 })();
